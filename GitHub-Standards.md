@@ -15,6 +15,7 @@ These are any branches where new features are being developed. They are branched
 *Main and Pre-Main are branches where no actual development should occur. If something is wrong in those branches, make a new branch to fix it.*
 
 Example:
+
 <img width="684" alt="BranchBreakdown" src="https://github.com/user-attachments/assets/e7afcd97-dc7c-4de6-900c-0f8f8e56c0b0" />
 ### Creating a Branch
 ---
@@ -66,6 +67,7 @@ As long as that is included in the title of the pull request, it will be linked 
 The description should be a short summary of the issue to clue the reviewer into what the pull request is about and for organization purposes.
 
 Example:
+
 <img width="680" alt="PullRequestDescription" src="https://github.com/user-attachments/assets/32adf89d-6fb5-474e-9c13-6a2dbe4c685f" />
 
 ### Reviewing Pull Requests:
