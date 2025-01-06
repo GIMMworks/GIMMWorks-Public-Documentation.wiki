@@ -42,6 +42,7 @@ A descriptive commit follows these rules:
 2. If a commits content is too large to explain in a summary, paraphrase and write bullet points in the description
 
 Example: 
+
 <img width="180" alt="CommitExample1" src="https://github.com/user-attachments/assets/22c3f3b8-5be0-45b9-92cd-b282708c322c" />
 
 
