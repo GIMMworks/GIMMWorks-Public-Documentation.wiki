@@ -17,6 +17,7 @@ These are any branches where new features are being developed. They are branched
 Example:
 
 <img width="684" alt="BranchBreakdown" src="https://github.com/user-attachments/assets/e7afcd97-dc7c-4de6-900c-0f8f8e56c0b0" />
+
 ### Creating a Branch
 ---
 Branches will be created as needed to resolve issues in the Github projects board. When creating a branch follow this structure for the best readability and understanding going forward.
