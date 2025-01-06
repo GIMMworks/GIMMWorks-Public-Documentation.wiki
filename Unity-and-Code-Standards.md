@@ -1,3 +1,6 @@
+This document outlines the C# coding standards for Unity projects to ensure we have clean, readable, and efficient code. Team members should aim to follow these guidelines to maintain consistency and an ease of collaboration with other members.
+
+
 ## General Principles
 
 1. **Clean and Readable Code**: Code should be easy to read and understand. Readability is extremely important for future developers to return to and understand quickly.
