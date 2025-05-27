@@ -1,5 +1,6 @@
 These are a set of guidelines for best practices while coding in our web apps. Please follow these unless they do not work to the specifications of the project.
 ### Labeling Standard
+---
 **Variables**  - camelCase
 **Constants** -  FULL CAPS
 **Functions** - PascalCase Verbs (Get, Set, Update, Delete, etc…)
@@ -7,6 +8,7 @@ These are a set of guidelines for best practices while coding in our web apps. P
 **Components** - lowercase
 
 ### Web Pages vs Components
+---
 When working on a website it's important to know the different between web pages and components and when to use them. Understanding that can ensure more reusability between webpages and faster development.
 
 #### The Difference
