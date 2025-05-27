@@ -34,6 +34,7 @@ Documentation is very important for ensuring readability of our websites and pro
 Example:
 
 <img width="395" alt="Pasted image 20250214150923" src="https://github.com/user-attachments/assets/d70801a6-3f96-432e-873d-ace9a7913d64" />
+
 ##### Function Comments
 - Each function that is created in a page should have a short description above it explaining what it does.
 - If the function has a more complicated piece to it then it needs a // comment explaining what it's for
