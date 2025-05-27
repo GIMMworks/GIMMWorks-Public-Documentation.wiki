@@ -32,19 +32,20 @@ Documentation is very important for ensuring readability of our websites and pro
 - At the top of a page there should be a comment that has a simple description of what the page is for and what functionality it contains.
 
 Example:
-![[Pasted image 20250214150923.png]]
+<img width="395" alt="Pasted image 20250214150923" src="https://github.com/user-attachments/assets/d70801a6-3f96-432e-873d-ace9a7913d64" />
 ##### Function Comments
 - Each function that is created in a page should have a short description above it explaining what it does.
 - If the function has a more complicated piece to it then it needs a // comment explaining what it's for
 
 Example: 
-![[Pasted image 20250214151226.png]]
+<img width="601" alt="Pasted image 20250214151226" src="https://github.com/user-attachments/assets/b179325f-eaf2-458d-b470-7f2f6ce6cb91" />
 
 ##### CSS Comments
 - For each page or types of CSS styles there should be a comment above the a section to more easily identify where you are in a page.
 
 Example:
-![[Pasted image 20250214151545.png]]
+<img width="677" alt="Pasted image 20250214151545" src="https://github.com/user-attachments/assets/cdbb85aa-cd03-456c-889d-b74361fc7df6" />
+
 ### Style Rules
 ---
 When creating CSS rules for our websites you should follow these guidelines to ensure css is easy to navigate and update.
@@ -55,10 +56,11 @@ When creating CSS rules for our websites you should follow these guidelines to e
 2. Style should only contain what is necessary to make it work
 
 Example:
-![[Pasted image 20250214155432.png]] 
+<img width="153" alt="Pasted image 20250214155432" src="https://github.com/user-attachments/assets/ca5cac2b-de60-433e-8dad-882740de0694" />
 
 ###### CSS Page List:
 Each project should have these three CSS files and you need to create your styles accordingly.
+There might be a need for more than one but try to keep them within these three to start.
 
 - index.css - All basic styles should go in here, things that will be across all pages
 - components.css - All unique styles for buttons, boxes and etc... should go in here
